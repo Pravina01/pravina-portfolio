@@ -1,0 +1,260 @@
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</body>
+
+<!-- Navigation Bar -->
+
+<header>
+
+    <h2 class="logo">Pravina.</h2>
+
+    <button class="menu-toggle"
+        id="menu-toggle"
+        onclick="toggleMenu()"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="nav-menu">
+
+        <a href="#home" onclick="closeMenu()">Home</a>
+
+        <a href="#about" onclick="closeMenu()">About</a>
+
+        <a href="#education" onclick="closeMenu()">Education</a>
+
+        <a href="#skills" onclick="closeMenu()">Skills</a>
+
+        <a href="#projects" onclick="closeMenu()">Projects</a>
+
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- Home Section -->
+
+<section id="home">
+
+    <div class="home-content">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Pravina</h1>
+        <div class="profile-container">
+    <img src="images/profile.jpeg"
+         alt="Pravina Profile Photo"
+         class="profile-img">
+</div>
+<a href="resume/Pravina_Resume.pdf"
+   download
+   class="resume-btn">
+   Download Resume
+</a>
+
+        <h2>AI & Data Science Student</h2>
+
+        <p>
+            B.Tech Artificial Intelligence and
+            Data Science student at VSB Engineering
+            College, Karur.
+
+            Passionate about Programming,
+            Web Development and AI Technologies.
+        </p>
+
+        <a href="#about" class="btn">
+            About Me
+        </a>
+
+        <a href="#contact" class="btn">
+            Contact Me
+        </a>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section id="about" class="about-section">
+
+    <h2>About Me</h2>
+
+    <div class="about-content">
+
+        <p>
+            Hello! I'm Pravina, a B.Tech Artificial
+            Intelligence and Data Science student
+            at VSB Engineering College, Karur.
+
+            I am passionate about technology,
+            programming, Artificial Intelligence
+            and Data Science.
+
+            I enjoy developing websites, learning
+            programming languages and exploring
+            innovative technologies.
+
+            My goal is to become a skilled
+            technology professional and build
+            creative solutions to real-world problems.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Education Section -->
+
+<section id="education">
+
+    <h2>My Education</h2>
+
+    <div class="education-card">
+
+        <h3>B.Tech Artificial Intelligence
+        and Data Science</h3>
+
+        <h4>VSB Engineering College, Karur</h4>
+
+        <p>
+            Currently pursuing my undergraduate
+            degree with an interest in Artificial
+            Intelligence and Data Science.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Object-Oriented Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQL</h3>
+            <p>Database Management</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal portfolio
+                website developed using HTML,
+                CSS and JavaScript.
+            </p>
+
+            <span>HTML | CSS | JavaScript</span>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Calculator Application</h3>
+
+            <p>
+                A simple calculator application
+                designed to perform basic
+                mathematical operations.
+            </p>
+
+            <span>HTML | CSS | JavaScript</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Feel free to contact me!</p>
+
+    <div class="contact-container">
+
+        <form id="contact-form">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Enter Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+            <p id="success-message"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
